@@ -20,7 +20,7 @@ noBtn.addEventListener('touchstart', (e) => { // Para Celular
 
 // Acción al presionar "Sí"
 yesBtn.addEventListener('click', () => {
-    question.innerHTML = "¡Sabía que dirías que sí😊! Gracias por llenar mis dias de alegria y hacer que mi corazón lata más fuerte, sera nuestro primer san valentín juntos. Te amo❤️ muchisimo mi princesa hermosa ❤️";
+    question.innerHTML = "¡Sabía que dirías que sí😊! Gracias por llenar mis dias de alegria y hacer que mi corazón lata más fuerte, sera nuestro primer san valentín juntos. Te amo❤️";
     mainGif.src = "celebracion.gif";
     // Ocultar botones
     noBtn.style.display = 'none';
